@@ -2,7 +2,7 @@ Base64 formatında kodlanmış Powershell komutu Sysmon olmadan çalıştırıla
 
 ## Base64 formatında kodlanmış PowerShell komutlarının çalıştırılması
 ### TESTİN AMACI:
-Base64 formatında kodlanmış PowerShell komutlarının Sysmon ve Wazuh aracılıpıyla tespit edilip edilemediğini gözlemlemek.
+Base64 formatında kodlanmış PowerShell komutlarının Sysmon ve Wazuh aracılığıyla tespit edilip edilemediğini gözlemlemek.
 ### UYGULANMASI:
 ossec.conf dosyasına Sysmon'u izlemek için gerekli ekleme yapıldı. Bu sayede Wazuh Agent, Sysmon'un Operational kanalındaki olayları toplayarak Wazuh Manager'a iletir.
 Base64 formatında kodlanmış zararsız bir PowerShell komutu çalıştırıldı.
